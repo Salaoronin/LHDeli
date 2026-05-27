@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LH Deli - Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <nav class="nav-container">
+        <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="LH Deli logo">
+            <span>LH Deli</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="catalog.html">Menu</a></li>
+            <li><a href="checkout.html">Checkout</a></li>
+        </ul>
+    </nav>
+</header>
+<main class="admin-page">
+    <section id="adminLoginSection" class="admin-login">
+        <div class="admin-card">
+            <h2>Admin Login</h2>
+            <p>Enter the admin password to view inventory and store directory.</p>
+            <form id="adminLoginForm">
+                <label for="adminPassword">Admin Password</label>
+                <input type="password" id="adminPassword" required>
+                <button class="btn btn-primary" type="submit">Sign In</button>
+            </form>
+            <p id="adminLoginMessage" class="admin-message">Only administrators may access this page.</p>
+        </div>
+    </section>
+
+    <section id="adminPanel" class="admin-panel hidden">
+        <div class="admin-header">
+            <div>
+                <h2>Store Administration</h2>
+                <p>Manage inventory and view store locations.</p>
+            </div>
+            <button id="logoutAdmin" class="btn btn-secondary">Log Out</button>
+        </div>
+
+        <section class="admin-section">
+            <h3>Inventory Management</h3>
+            <div id="inventoryContainer"></div>
+        </section>
+
+        <section class="admin-section">
+            <h3>Store Directory</h3>
+            <div id="storeDirectory"></div>
+        </section>
+    </section>
+</main>
+<footer class="site-footer">
+    <div class="footer-content">
+        <p>© 2026 LH Deli. All Rights Reserved.</p>
+    </div>
+</footer>
+<script src="js/cart.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

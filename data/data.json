@@ -1,0 +1,220 @@
+{
+  "categories": [
+    "Roasted",
+    "Crispy Chicken",
+    "Spicy Chicken",
+    "Rice Meals"
+  ],
+
+  "featuredProducts": [
+    {
+      "id": 1,
+      "name": "Sweet Garlic Deli Roast",
+      "price": 275,
+      "category": "Roasted",
+      "image": "images/DeliRoast.jpg",
+      "description": "Whole sweet garlic roasted chicken."
+    },
+
+    {
+      "id": 2,
+      "name": "Crispy Deli Fried Chicken",
+      "price": 50,
+      "category": "Crispy Chicken",
+      "image": "images/DeliFried.jpg",
+      "description": "Crunchy and juicy deli fried chicken."
+    },
+
+    {
+      "id": 3,
+      "name": "Spicy Deli Fried Chicken",
+      "price": 55,
+      "category": "Spicy Chicken",
+      "image": "images/SpicyFried.jpg",
+      "description": "Spicy crispy fried chicken."
+    }
+  ],
+
+  "products": [
+    {
+      "id": 1,
+      "name": "Sweet Garlic Deli Roast",
+      "price": 275,
+      "category": "Roasted",
+      "image": "images/DeliRoast.jpg",
+      "description": "Whole sweet garlic roasted chicken.",
+      "ingredients": [
+        "Chicken",
+        "Garlic",
+        "Seasonings"
+      ],
+      "nutrition": {
+        "calories": 950,
+        "protein": "65g",
+        "fat": "55g"
+      },
+      "stock": "Available"
+    },
+    {
+      "id": 2,
+      "name": "Half Sweet Garlic Deli Roast Chicken Meal",
+      "price": 138,
+      "category": "Roasted",
+      "image": "images/RoastMeal.jpg",
+      "description": "Half sweet garlic roasted chicken Meal.",
+      "ingredients": [
+        "Rice",
+        "Chicken",
+        "Garlic",
+        "Seasonings"
+      ],
+      "nutrition": {
+        "calories": 475,
+        "protein": "32.5g",
+        "fat": "27.5g"
+      },
+      "stock": "Available"
+    },
+
+    {
+      "id": 3,
+      "name": "Crispy Deli Fried Chicken",
+      "price": 50,
+      "category": "Crispy Chicken",
+      "image": "images/DeliFried.jpg",
+      "description": "Crunchy deli fried chicken.",
+      "ingredients": [
+        "Chicken",
+        "Flour",
+        "Cooking Oil"
+      ],
+      "nutrition": {
+        "calories": 320,
+        "protein": "20g",
+        "fat": "18g"
+      },
+      "stock": "Available"
+    },
+
+    {
+      "id": 4,
+      "name": "Spicy Deli Fried Chicken",
+      "price": 55,
+      "category": "Spicy Chicken",
+      "image": "images/SpicyFried.jpg",
+      "description": "Spicy deli fried chicken.",
+      "ingredients": [
+        "Chicken",
+        "Spicy Powder",
+        "Cooking Oil"
+      ],
+      "nutrition": {
+        "calories": 340,
+        "protein": "22g",
+        "fat": "19g"
+      },
+      "stock": "Available"
+    },
+
+    {
+      "id": 5,
+      "name": "1 PC Spicy Crispy Chicken with Rice",
+      "price": 70,
+      "category": "Rice Meals",
+      "image": "images/CrispyMeal.jpg",
+      "description": "One piece crispy chicken with rice.",
+      "ingredients": [
+        "Chicken",
+        "Rice"
+      ],
+      "nutrition": {
+        "calories": 430,
+        "protein": "21g",
+        "fat": "15g"
+      },
+      "stock": "Available"
+    },
+
+    {
+      "id": 6,
+      "name": "1 PC Spicy Crispy Chicken with Rice",
+      "price": 70,
+      "category": "Rice Meals",
+      "image": "images/SpicyMeal.jpg",
+      "description": "One piece spicy crispy chicken with rice.",
+      "ingredients": [
+        "Chicken",
+        "Spicy Powder",
+        "Rice"
+      ],
+      "nutrition": {
+        "calories": 430,
+        "protein": "21g",
+        "fat": "15g"
+      },
+      "stock": "Available"
+    }, 
+
+    {
+      "id": 7,
+      "name": "2 PC Crispy Chicken with Rice",
+      "price": 110,
+      "category": "Rice Meals",
+      "image": "images/2pcMeal.png",
+      "description": "Two pieces crispy chicken with rice.",
+      "ingredients": [
+        "Chicken",
+        "Rice"
+      ],
+      "nutrition": {
+        "calories": 700,
+        "protein": "40g",
+        "fat": "30g"
+      },
+      "stock": "Available"
+    }, 
+
+    {
+      "id": 8,
+      "name": "2 PC Spicy Crispy Chicken with Rice",
+      "price": 110,
+      "category": "Rice Meals",
+      "image": "images/2pcSpicyMeal.png",
+      "description": "Two pieces crispy chicken with rice.",
+      "ingredients": [
+        "Chicken",
+        "Spicy Powder",   
+        "Rice"
+      ],
+      "nutrition": {
+        "calories": 700,
+        "protein": "40g",
+        "fat": "30g"
+      },
+      "stock": "Available"
+    }
+  ],
+  "stores": [
+    {
+      "id": 1,
+      "name": "LH Deli Main Branch",
+      "address": "123 Flavor Avenue, City Center",
+      "phone": "0917-123-4567",
+      "hours": "8AM - 10PM"
+    },
+    {
+      "id": 2,
+      "name": "LH Deli East Side",
+      "address": "45 Crispy Road, East District",
+      "phone": "0917-234-5678",
+      "hours": "9AM - 10PM"
+    },
+    {
+      "id": 3,
+      "name": "LH Deli South Hub",
+      "address": "88 Roasted Street, South Town",
+      "phone": "0917-345-6789",
+      "hours": "8AM - 9PM"
+    }
+  ]
+}
